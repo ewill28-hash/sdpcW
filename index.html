@@ -1398,11 +1398,11 @@
                                             <button onClick={() => setAdminSort('name')} className={`flex-1 py-2 text-[11px] font-black rounded-xl transition-all ${adminSort === 'name' ? 'bg-white text-slate-900 shadow-sm' : 'text-gray-400 hover:text-gray-600'}`}>
                                                 이름순 정렬
                                             </button>
-                                            <button onClick={() => setAdminSort('rating')} className={`flex-1 py-2 text-[11px] font-black rounded-xl transition-all ${adminSort === 'rating' ? 'bg-white text-slate-900 shadow-sm' : 'text-gray-400 hover:text-gray-600'}`}>
-                                                레이팅순 정렬
-                                            </button>
                                             <button onClick={() => setAdminSort('matches')} className={`flex-1 py-2 text-[11px] font-black rounded-xl transition-all ${adminSort === 'matches' ? 'bg-white text-slate-900 shadow-sm' : 'text-gray-400 hover:text-gray-600'}`}>
                                                 경기수 정렬
+                                            </button>
+                                            <button onClick={() => setAdminSort('rating')} className={`flex-1 py-2 text-[11px] font-black rounded-xl transition-all ${adminSort === 'rating' ? 'bg-white text-slate-900 shadow-sm' : 'text-gray-400 hover:text-gray-600'}`}>
+                                                레이팅순 정렬
                                             </button>
                                         </div>
 
@@ -1418,8 +1418,8 @@
                                                             <span className="font-extrabold text-slate-800 text-sm">{m.name}</span>
                                                         </div>
                                                         <div className="flex items-center">
-                                                            <div className="text-[10px] text-gray-400 font-bold bg-gray-100 px-1.5 py-0.5 rounded mr-2">
-                                                                {stats.total}경기
+                                                            <div className="text-[11px] text-gray-400 font-bold bg-gray-100 px-1.5 py-0.5 rounded mr-2">
+                                                                {stats.total} 경기
                                                             </div>
                                                             <input type="number" step="0.001" defaultValue={(m.rating || INITIAL_RATING).toFixed(3)}
                                                                 onBlur={async (e) => {
